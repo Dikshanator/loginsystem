@@ -6,8 +6,8 @@ import nodemailer from "nodemailer";
   port: 587,
   secure: false, // use STARTTLS (upgrade connection to TLS after connecting)
   auth: {   
-    user: "dikshantdahal100@gmail.com",
-    pass: "jgtu clup wypl xvpt",
+    user: process.env.EMAIL_USER,
+    pass: process.env.EMAIL_PASS,
   },
 })
 const sendEmail=async () => {
